@@ -1,0 +1,6 @@
+{
+  "name": "Gerador de Relatórios Instagram",
+  "description": "Gerador de relatórios de métricas do Instagram com estética minimalista premium em Midnight Blue e Metallic Silver.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
